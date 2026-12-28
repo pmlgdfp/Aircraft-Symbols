@@ -6,3 +6,7 @@ RawVideo=0
 Equip_ProMode=0
 Track_HistoryDots_GND=0
 end
+each GRplugin.dll GRpluginSettingsLocal.txt GRpluginSettings.txt
+Airport_SMR_Raw=0
+Airport_SMR_Track=2
+end

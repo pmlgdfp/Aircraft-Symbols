@@ -57,7 +57,7 @@ Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um*
 
 1. Fecha o EuroScope.
 2. Abre **Aircraft-Symbols-Setup.exe** e escolhe a pasta do pacote da tua vACC. Ele guarda uma cópia dos ficheiros que lá estão, com `.before` no fim do nome.
-3. À mão: guarda tu uma cópia e põe **TopSkySymbols.txt** na pasta do TopSky e **GRpluginSymbols.txt** na pasta do Ground Radar. Cola as linhas do terceiro ficheiro no princípio de `GRpluginSettingsLocal.txt`.
+3. À mão: guarda tu uma cópia e põe **TopSkySymbols.txt** na pasta do TopSky e **GRpluginSymbols.txt** na pasta do Ground Radar. Cola as linhas do terceiro ficheiro em `GRpluginSettingsLocal.txt`, no princípio e no fim, como lá diz.
 4. Abre o EuroScope.
 
 ### Tirar

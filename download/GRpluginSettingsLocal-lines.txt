@@ -1,3 +1,9 @@
+//At the top of GRpluginSettingsLocal.txt
 RawVideo=0
 Equip_ProMode=0
 Track_HistoryDots_GND=0
+
+//At the bottom of GRpluginSettingsLocal.txt, once for each airport (this one is for Faro)
+[LPFR]
+Airport_SMR_Raw=0
+Airport_SMR_Track=2
