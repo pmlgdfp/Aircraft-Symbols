@@ -1,0 +1,3 @@
+RawVideo=0
+Equip_ProMode=0
+Track_HistoryDots_GND=0

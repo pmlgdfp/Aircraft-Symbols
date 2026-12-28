@@ -1,0 +1,8 @@
+block AIRCRAFT-SYMBOLS
+file TopSky.dll TopSkySymbols.txt
+file GRplugin.dll GRpluginSymbols.txt
+lines GRplugin.dll GRpluginSettingsLocal.txt
+RawVideo=0
+Equip_ProMode=0
+Track_HistoryDots_GND=0
+end
