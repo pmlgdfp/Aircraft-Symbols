@@ -2,13 +2,15 @@
 
 Os aviões em bolinha, no radar e no radar de solo.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/Aircraft-Symbols-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/Aircraft-Symbols/releases/latest) · [Manual em PDF](manual/Aircraft-Symbols-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Aircraft-Symbols/total?label=downloads)
 
 ![Aircraft Symbols](images/aircraft-symbols-ground.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`Aircraft-Symbols-Quick.exe`](download/Aircraft-Symbols-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`Aircraft-Symbols-Quick.exe`](https://github.com/pmlgdfp/Aircraft-Symbols/releases/latest/download/Aircraft-Symbols-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope.
 3. Não há nada para ligar: os aviões já aparecem em bolinha.
 
@@ -33,16 +35,16 @@ O **Aircraft Symbols** mostra os aviões como uma bolinha. No radar substitui os
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/Aircraft-Symbols/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`Aircraft-Symbols-Quick.exe`](download/Aircraft-Symbols-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`Aircraft-Symbols-Setup.exe`](download/Aircraft-Symbols-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`Aircraft-Symbols.zip`](download/Aircraft-Symbols.zip?raw=true) | Tudo numa pasta, com este manual e as licenças. |
-| [`TopSkySymbols.txt`](download/TopSkySymbols.txt?raw=true) | Os símbolos do radar. |
-| [`GRpluginSymbols.txt`](download/GRpluginSymbols.txt?raw=true) | Os símbolos do radar de solo. |
-| [`GRpluginSettingsLocal-lines.txt`](download/GRpluginSettingsLocal-lines.txt?raw=true) | As linhas que tiram a forma do avião no radar de solo. |
+| [`Aircraft-Symbols-Quick.exe`](https://github.com/pmlgdfp/Aircraft-Symbols/releases/latest/download/Aircraft-Symbols-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`Aircraft-Symbols-Setup.exe`](https://github.com/pmlgdfp/Aircraft-Symbols/releases/latest/download/Aircraft-Symbols-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`Aircraft-Symbols.zip`](https://github.com/pmlgdfp/Aircraft-Symbols/releases/latest/download/Aircraft-Symbols.zip) | Tudo numa pasta, com este manual e as licenças. |
+| [`TopSkySymbols.txt`](https://github.com/pmlgdfp/Aircraft-Symbols/releases/latest/download/TopSkySymbols.txt) | Os símbolos do radar. |
+| [`GRpluginSymbols.txt`](https://github.com/pmlgdfp/Aircraft-Symbols/releases/latest/download/GRpluginSymbols.txt) | Os símbolos do radar de solo. |
+| [`GRpluginSettingsLocal-lines.txt`](https://github.com/pmlgdfp/Aircraft-Symbols/releases/latest/download/GRpluginSettingsLocal-lines.txt) | As linhas que tiram a forma do avião no radar de solo. |
 
 ### Rápido
 

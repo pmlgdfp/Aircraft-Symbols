@@ -2,13 +2,15 @@
 
 Aircraft as small circles, on the radar and on the ground radar.
 
-**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/Aircraft-Symbols-Manual-EN.pdf)
+**English** · [Português](README.pt.md) · [Download](https://github.com/pmlgdfp/Aircraft-Symbols/releases/latest) · [Manual in PDF](manual/Aircraft-Symbols-Manual-EN.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Aircraft-Symbols/total?label=downloads)
 
 ![Aircraft Symbols](images/aircraft-symbols-ground.png)
 
 ## Install and use, in short
 
-1. Download [`Aircraft-Symbols-Quick.exe`](download/Aircraft-Symbols-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+1. Download [`Aircraft-Symbols-Quick.exe`](https://github.com/pmlgdfp/Aircraft-Symbols/releases/latest/download/Aircraft-Symbols-Quick.exe), close EuroScope and double-click it. It installs everything by itself.
 2. Open EuroScope.
 3. There is nothing to switch on: the aircraft already appear as circles.
 
@@ -33,16 +35,16 @@ There is also the normal installer, the `.zip` and the single files: see [Instal
 
 ### What there is to download
 
-Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+Everything is on the project page, in [Releases](https://github.com/pmlgdfp/Aircraft-Symbols/releases/latest). Choose **one** of these files:
 
 | File | What it is for |
 |---|---|
-| [`Aircraft-Symbols-Quick.exe`](download/Aircraft-Symbols-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
-| [`Aircraft-Symbols-Setup.exe`](download/Aircraft-Symbols-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
-| [`Aircraft-Symbols.zip`](download/Aircraft-Symbols.zip?raw=true) | Everything in a folder, with this manual and the licences. |
-| [`TopSkySymbols.txt`](download/TopSkySymbols.txt?raw=true) | The symbols of the radar. |
-| [`GRpluginSymbols.txt`](download/GRpluginSymbols.txt?raw=true) | The symbols of the ground radar. |
-| [`GRpluginSettingsLocal-lines.txt`](download/GRpluginSettingsLocal-lines.txt?raw=true) | The lines that take away the shape of the aircraft on the ground radar. |
+| [`Aircraft-Symbols-Quick.exe`](https://github.com/pmlgdfp/Aircraft-Symbols/releases/latest/download/Aircraft-Symbols-Quick.exe) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
+| [`Aircraft-Symbols-Setup.exe`](https://github.com/pmlgdfp/Aircraft-Symbols/releases/latest/download/Aircraft-Symbols-Setup.exe) | Normal. Installer where you choose the folder. |
+| [`Aircraft-Symbols.zip`](https://github.com/pmlgdfp/Aircraft-Symbols/releases/latest/download/Aircraft-Symbols.zip) | Everything in a folder, with this manual and the licences. |
+| [`TopSkySymbols.txt`](https://github.com/pmlgdfp/Aircraft-Symbols/releases/latest/download/TopSkySymbols.txt) | The symbols of the radar. |
+| [`GRpluginSymbols.txt`](https://github.com/pmlgdfp/Aircraft-Symbols/releases/latest/download/GRpluginSymbols.txt) | The symbols of the ground radar. |
+| [`GRpluginSettingsLocal-lines.txt`](https://github.com/pmlgdfp/Aircraft-Symbols/releases/latest/download/GRpluginSettingsLocal-lines.txt) | The lines that take away the shape of the aircraft on the ground radar. |
 
 ### The quick way
 
